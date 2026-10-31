@@ -1,5 +1,9 @@
 # [ENC]
 
+> [!WARNING]
+> **This project is no longer maintained.** It has been replaced by **[Enc-Go](https://github.com/Nubuki-all/Enc-Go)**, its rewrite in Go.
+> This repository is archived and kept for reference only; please use Enc-Go for new deployments.
+
 [![pyLint](https://github.com/Nubuki-all/Tg-encoder/actions/workflows/pyLint.yml/badge.svg?branch=main)](https://github.com/Nubuki-all/Tg-encoder/actions/workflows/pyLint.yml)
 
 __Still in beta…__
